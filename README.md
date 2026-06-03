@@ -17,6 +17,8 @@ booknow_booking.csv – BookNow bookings
 booknow_visits.csv – Daily audience counts
 date_info.csv – Calendar info
 sample_submission.csv – Submission format (ID = book_theater_id + show_date, audience_count).
+
+
 Notes
 Audience counts can be influenced by holidays, weekends, theatre type, and booking trends.
 The dataset is anonymized; latitude and longitude are approximate values.
